@@ -1767,8 +1767,211 @@ DESCRIPTION:6:00–6:31/km\n\nAll easy: your legs are carrying yesterday's
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:str-20261130@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Strength Training (20 min)
+DESCRIPTION:• Split squats\n• RDLs\n• Calf raises\n• Core circuit\n
+ \nPurpose: Injury resistance & power
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261201@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:4 km easy
+DESCRIPTION:6:00–6:31/km\n\nEasy aerobic running. Keep it conversational.
+ \n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261202@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Run club (3.5 km easy)
+DESCRIPTION:Pacing the group\n\nYour fixed run. Counts as easy when you're 
+ pacing.\n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261203@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:4 km easy + strides
+DESCRIPTION:6:00–6:31/km\n\nEasy\, then 6 × 20 s relaxed strides with fu
+ ll walk-back recovery.\n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:str-20261204@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Strength Training (20 min)
+DESCRIPTION:• Split squats\n• RDLs\n• Calf raises\n• Core circuit\n
+ \nPurpose: Injury resistance & power
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261205@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:4 km easy
+DESCRIPTION:6:00–6:31/km\n\nEasy aerobic running. Keep it conversational.
+ \n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261206@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:5.5 km long run
+DESCRIPTION:6:00–6:31/km\n\nAerobic endurance. Relaxed\, conversational t
+ he whole way.\n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:str-20261207@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Strength Training (20 min)
+DESCRIPTION:• Split squats\n• RDLs\n• Calf raises\n• Core circuit\n
+ \nPurpose: Injury resistance & power
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261208@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:4 km easy
+DESCRIPTION:6:00–6:31/km\n\nEasy aerobic running. Keep it conversational.
+ \n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261209@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Run club (5.5 km easy)
+DESCRIPTION:Pacing the group\n\nYour fixed run. Counts as easy when you're 
+ pacing.\n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:str-20261211@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Strength Training (20 min)
+DESCRIPTION:• Split squats\n• RDLs\n• Calf raises\n• Core circuit\n
+ \nPurpose: Injury resistance & power
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261212@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:8.5 km easy
+DESCRIPTION:6:00–6:31/km\n\nEasy aerobic running while your body clock ca
+ tches up.\n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261213@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:8.5 km long run
+DESCRIPTION:6:00–6:31/km\n\nAerobic endurance. Relaxed\, conversational t
+ he whole way.\n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:str-20261214@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Strength Training (20 min)
+DESCRIPTION:• Split squats\n• RDLs\n• Calf raises\n• Core circuit\n
+ \nPurpose: Injury resistance & power
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261215@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:4.5 km easy
+DESCRIPTION:6:00–6:31/km\n\nEasy aerobic running. Keep it conversational.
+ \n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261216@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:6.5 km easy
+DESCRIPTION:6:00–6:31/km\n\nRun club is in Cincinnati\, so an easy run in
+ stead.\n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261217@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:4.5 km threshold
+DESCRIPTION:5:00–5:15/km\n\n2 km easy\, 3 × 8 min at threshold with 2 mi
+ n jog\, then easy to finish.\n\nPlanned by your Daily Desk coach\, 2026-11
+ -30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:str-20261218@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Strength Training (20 min)
+DESCRIPTION:• Split squats\n• RDLs\n• Calf raises\n• Core circuit\n
+ \nPurpose: Injury resistance & power
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261219@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:5K time trial
+DESCRIPTION:Best even effort\n\n2 km easy\, 4 strides\, then 5 km as fast a
+ s you can hold evenly\, then 1.5 km easy. Enter the time on the Coach tab:
+  it resets your paces and the sub-1:30 forecast.\n\nPlanned by your Daily 
+ Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:run-20261220@ms-runs
+DTSTAMP:20261130T124000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:7.5 km long run (easy)
+DESCRIPTION:6:00–6:31/km\n\nAll easy: your legs are carrying yesterday's 
+ time trial.\n\nPlanned by your Daily Desk coach\, 2026-11-30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:race-20270717@ms-runs
-DTSTAMP:20261116T112000Z
+DTSTAMP:20261130T124000Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:RACE: UTMB Eiger E16
@@ -1777,7 +1980,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:race-20270919@ms-runs
-DTSTAMP:20261116T112000Z
+DTSTAMP:20261130T124000Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:RACE: Copenhagen Half Marathon
